@@ -12,7 +12,7 @@ set directory='~/tmp//,/var/tmp//,/tmp//'
 filetype off
 
 set backspace=2
-set colorcolumn=81,161
+set colorcolumn=81,121
 set completeopt+=menuone,noinsert,noselect
 set completeopt-=preview
 set expandtab
@@ -27,6 +27,7 @@ set linebreak
 set mouse=a
 set nocursorcolumn
 set nocursorline
+set noemoji
 set nohidden
 set noerrorbells
 set noshowmode
@@ -51,35 +52,34 @@ set wildmode=longest:full
 " Plugins
 
 call plug#begin('$HOME/.vim/plugins')
-Plug 'asheq/close-buffers.vim'
-Plug 'dense-analysis/ale'
+" Plug 'asheq/close-buffers.vim'
+" Plug 'dense-analysis/ale'
 Plug 'editorconfig/editorconfig-vim'
 Plug 'junegunn/fzf'
 Plug 'junegunn/fzf.vim'
 Plug 'junegunn/goyo.vim'
-Plug 'lifepillar/vim-mucomplete'
-Plug 'lambdalisue/vim-fern'
-Plug 'maxmellon/vim-jsx-pretty'
+" Plug 'lifepillar/vim-mucomplete'
+" Plug 'maxmellon/vim-jsx-pretty'
 Plug 'mg979/vim-visual-multi'
 Plug 'nathanaelkane/vim-indent-guides'
-Plug 'peitalin/vim-jsx-typescript'
-Plug 'shannonmoeller/vim-javascript'
-Plug 'shannonmoeller/vim-monokai256'
-Plug 'sindresorhus/focus', { 'rtp': 'vim' }
-Plug 'solarnz/thrift.vim'
+" Plug 'peitalin/vim-jsx-typescript'
+" Plug 'shannonmoeller/vim-javascript'
+" Plug 'shannonmoeller/vim-monokai256'
+" Plug 'sindresorhus/focus', { 'rtp': 'vim' }
+" Plug 'solarnz/thrift.vim'
 Plug 'tomtom/tcomment_vim'
-Plug 'tpope/vim-fugitive'
+" Plug 'tpope/vim-fugitive'
 Plug 'tpope/vim-repeat'
 Plug 'tpope/vim-surround'
 Plug 'vim-airline/vim-airline'
 Plug 'vim-airline/vim-airline-themes'
-Plug 'vim-scripts/cssminister'
-Plug 'xolox/vim-colorscheme-switcher'
-Plug 'xolox/vim-misc'
-Plug 'xolox/vim-session'
+Plug 'noahfrederick/vim-noctu'
+" Plug 'vim-scripts/cssminister'
+" Plug 'xolox/vim-colorscheme-switcher'
+" Plug 'xolox/vim-misc'
+" Plug 'xolox/vim-session'
 call plug#end()
 
-let g:UltiSnipsExpandTrigger="<c-e>"
 let g:airline#extensions#ale#enabled = 1
 let g:airline#extensions#tabline#close_symbol = '×'
 let g:airline#extensions#tabline#enabled = 1
@@ -233,7 +233,8 @@ nnoremap <silent> <Leader>m :call <SID>syn_group()<CR>
 
 syntax on
 syntax sync minlines=1024
-color monokai256
+" color monokai256
+color noctu
 let &showbreak='└ '
 
 hi TrailingSpace ctermbg=199

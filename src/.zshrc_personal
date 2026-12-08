@@ -87,6 +87,7 @@ compdef xv=vim
 # Aliases
 
 alias ag='ag --hidden --smart-case'
+alias boop='say command "$([ "$?" -ne 0 ] && echo failed || echo succeeded)"'
 alias cp='cp -i'
 alias g='git'
 alias gb='bulk git'
